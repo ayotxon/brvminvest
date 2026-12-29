@@ -1,5 +1,15 @@
 [
  {
+  "date": "2026-12-29",
+  "label": "Mardi 29 décembre 2026",
+  "lastUpdate": "2026-12-29T16:53:00Z",
+  "hausses": 28,
+  "baisses": 12,
+  "stables": 8,
+  "composite": 1.08,
+  "nStocks": 48
+ },
+ {
   "date": "2026-12-28",
   "label": "Lundi 28 décembre 2026",
   "lastUpdate": "2026-12-28T19:37:14Z",
